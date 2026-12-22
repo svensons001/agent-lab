@@ -1,0 +1,13 @@
+services:
+  fastgpt-app:
+    ports: !reset []
+    networks: [data, app, codesandbox, aiproxy, edge]
+    environment:
+      ROOT_KEY: CHANGE_ME_ROOT_KEY  # openssl rand -hex 16
+  fastgpt-rustfs:
+    ports: !reset []
+  fastgpt-agent-sandbox-proxy:
+    ports: !reset []
+networks:
+  edge:
+    external: true

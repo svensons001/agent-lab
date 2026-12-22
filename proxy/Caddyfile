@@ -1,0 +1,36 @@
+{
+	admin off
+}
+:80 {
+	redir https://{host}{uri} 308
+}
+*.agent.lab {
+	tls internal
+	@nr host nodered.agent.lab
+	handle @nr {
+		reverse_proxy nodered:1880
+	}
+	@n8n host n8n.agent.lab
+	handle @n8n {
+		reverse_proxy n8n:5678
+	}
+	@dify host dify.agent.lab
+	handle @dify {
+		reverse_proxy nginx:80
+	}
+	@owui host openwebui.agent.lab
+	handle @owui {
+		reverse_proxy open-webui:8080
+	}
+	@allm host anythingllm.agent.lab
+	handle @allm {
+		reverse_proxy anythingllm:3001
+	}
+	@fg host fastgpt.agent.lab
+	handle @fg {
+		reverse_proxy fastgpt-app:3000
+	}
+	handle {
+		respond "agent-lab: Host nodered/n8n/dify/openwebui/anythingllm/fastgpt .agent.lab verwenden" 404
+	}
+}

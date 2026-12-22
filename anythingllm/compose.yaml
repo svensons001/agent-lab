@@ -1,0 +1,18 @@
+services:
+  anythingllm:
+    image: mintplexlabs/anythingllm:1.21.0
+    restart: unless-stopped
+    cap_add:
+      - SYS_ADMIN
+    environment:
+      STORAGE_DIR: /app/server/storage
+      JWT_SECRET: CHANGE_ME_JWT_SECRET  # openssl rand -hex 24
+      TZ: Europe/Berlin
+    volumes:
+      - anythingllm_storage:/app/server/storage
+    networks: [allm_net, edge]
+volumes:
+  anythingllm_storage: {}
+networks:
+  allm_net: {}
+  edge: {external: true}

@@ -1,0 +1,20 @@
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:v0.14.3
+    restart: unless-stopped
+    environment:
+      OLLAMA_BASE_URL: http://192.168.1.33:11434
+      WEBUI_SECRET_KEY: CHANGE_ME_WEBUI_SECRET_KEY  # openssl rand -hex 24
+      WEBUI_AUTH: "true"
+      ENABLE_SIGNUP: "true"
+      ENABLE_OLLAMA_API: "true"
+      ENABLE_API_KEYS: "true"
+      TZ: Europe/Berlin
+    volumes:
+      - open_webui_data:/app/backend/data
+    networks: [owui_net, edge]
+volumes:
+  open_webui_data: {}
+networks:
+  owui_net: {}
+  edge: {external: true}

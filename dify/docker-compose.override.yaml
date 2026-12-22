@@ -1,0 +1,11 @@
+services:
+  nginx:
+    ports: !reset []
+    networks:
+      - default
+      - edge
+  plugin_daemon:
+    ports: !reset []
+networks:
+  edge:
+    external: true
