@@ -44,7 +44,8 @@ docker network create edge
 
 ## Acceptance (lab, 2026-12-22)
 
-Trigger + readback per product with a small local LLM: Node-RED http-in roundtrip, n8n webhook + executions readback, Dify blocking chat, OpenWebUI completions, AnythingLLM workspace chat, FastGPT chat completions — all passed with real model answers. Full status log: [hosting plan P1–P5](https://github.com/svensons001/Cross-platform_inter-agent_communication/blob/main/docs/hosting/agent-platforms-hosting-plan-2026-12-22.md).
+Trigger + readback per product with a small local LLM: Node-RED http-in roundtrip, n8n webhook + executions readback, Dify blocking chat, OpenWebUI completions, AnythingLLM workspace chat, FastGPT chat completions — all passed with real model answers.
+Node-RED additionally runs a demo flow set `Lab-Demo`: `GET /lab/status` returns uptime, Node version, flow count and timestamp; `GET /lab/llm` performs a real mini-completion through the Ollama proxy and returns `{antwort, modell, ms}`; an inject node ticks every 5 minutes into the debug log. Endpoints are served on the Node-RED vhost (`nodered.agent.lab`). Full status log: [hosting plan P1–P5](https://github.com/svensons001/Cross-platform_inter-agent_communication/blob/main/docs/hosting/agent-platforms-hosting-plan-2026-12-22.md).
 
 ## License
 
