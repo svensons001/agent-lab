@@ -50,10 +50,7 @@ n8n runs the same demo schema as workflow `Lab-Demo`: `GET /webhook/lab-status` 
 
 ## License
 
-Dual-licensed — choose either:
+MIT License - Copyright (c) 2026 Sven Hotzkow
 
-MIT License - Copyright (c) 2026 Sven Hotzkow
-MIT License - Copyright (c) 2026 Sven Hotzkow
-- Commercial licensing: [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
+See [LICENSE](LICENSE) for the full text.
 
-MIT License - Copyright (c) 2026 Sven Hotzkow
