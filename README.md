@@ -3,7 +3,7 @@
 
 # agent-lab
 
-[![License: PolyForm NC 1.0.0 + MIT](https://img.shields.io/badge/license-PolyForm%20NC%201.0.0%20%2B%20MIT-blue)](#license)
+MIT License - Copyright (c) 2026 Sven Hotzkow
 
 Part of · Teil von [Sven-Hotzkow](https://github.com/Sven-Hotzkow) · Docs & research: [Cross-platform_inter-agent_communication](https://github.com/svensons001/Cross-platform_inter-agent_communication)
 
@@ -52,8 +52,8 @@ n8n runs the same demo schema as workflow `Lab-Demo`: `GET /webhook/lab-status` 
 
 Dual-licensed — choose either:
 
-- [PolyForm Noncommercial License 1.0.0](LICENSE) (`LICENSE`) — free for noncommercial use.
-- [MIT License](LICENSE-MIT) (`LICENSE-MIT`) — permissive alternative, Copyright (c) 2026 Sven Hotzkow.
+MIT License - Copyright (c) 2026 Sven Hotzkow
+MIT License - Copyright (c) 2026 Sven Hotzkow
 - Commercial licensing: [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
 
-**DE:** Doppelt lizenziert — wahlweise PolyForm Noncommercial 1.0.0 (nicht-kommerziell frei) oder MIT (Copyright (c) 2026 Sven Hotzkow); kommerzielle Nutzung siehe LICENSE-COMMERCIAL.md. Vendor-Compose-Dateien (Dify, FastGPT) bleiben unter ihren Upstream-Lizenzen; sie sind hier nur als Deployment-Konfiguration mit Platzhaltern enthalten.
+MIT License - Copyright (c) 2026 Sven Hotzkow
